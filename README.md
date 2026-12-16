@@ -16,6 +16,21 @@ For local testing there is no real Chainlink feed, so `HelperConfig` deploys a *
 
 - 📘 Full theory notes and a line-by-line code walkthrough (Roman Urdu): [NOTES.md](NOTES.md)
 
+
+<!-- sepolia-deployment:start -->
+
+## Sepolia Testnet Deployment (verified on Etherscan)
+
+Deployed with Foundry (`forge script ... --broadcast --verify`) by `0xE4A1B4F4b145eaaE81AAf90211e35A60c1A1d7D4`. Chain ID 11155111.
+
+| Script | Contract | Address (verified source) | Tx |
+|---|---|---|---|
+| `DeployFundMe.s.sol` | FundMe | [`0x84da0b6c340b51dbbb59cf54bba325e1e6d6c2e5`](https://sepolia.etherscan.io/address/0x84da0b6c340b51dbbb59cf54bba325e1e6d6c2e5#code) | [`0x581a6d0a…`](https://sepolia.etherscan.io/tx/0x581a6d0a074bfc79d15636ef66ad97b4cfe0388b0a43ff2bffc23f2c507f888f) |
+
+On Sepolia the contract uses the real Chainlink ETH/USD feed `0x694AA1769357215DE4FAC081bf1f309aDC325306` (selected by `HelperConfig`).
+
+<!-- sepolia-deployment:end -->
+
 ---
 
 ## 1. Project structure
